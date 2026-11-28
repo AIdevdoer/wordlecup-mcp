@@ -1,10 +1,13 @@
 # Wordlecup MCP server
 
+[![AIdevdoer/wordlecup-mcp MCP server](https://glama.ai/mcp/servers/AIdevdoer/wordlecup-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AIdevdoer/wordlecup-mcp)
+
 A free, read-only remote [MCP](https://modelcontextprotocol.io) server with **football (soccer), NBA and NFL player data** from [wordlecup.today](https://wordlecup.today/), the daily player-guessing game. Ask your assistant who plays up front for Arsenal, how tall Haaland is, or how a guess would score against a mystery player in football Wordle.
 
 - **Endpoint:** `https://mcp.wordlecup.today/mcp` (Streamable HTTP, stateless, no auth, no API key)
 - **Setup guide:** https://wordlecup.today/en/football-mcp-server/
 - **Source:** https://github.com/AIdevdoer/wordlecup-mcp
+- **Listed on:** [Glama](https://glama.ai/mcp/servers/AIdevdoer/wordlecup-mcp) · [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=wordlecup)
 
 ## Tools
 
