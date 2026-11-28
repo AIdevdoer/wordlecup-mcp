@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.AIdevdoer/wordlecup-mcp",
+  "title": "Wordlecup",
+  "description": "Football (soccer), NBA and NFL player data and Wordle-style player comparisons from wordlecup.today",
+  "version": "1.0.0",
+  "websiteUrl": "https://wordlecup.today/en/football-mcp-server/",
+  "repository": {
+    "url": "https://github.com/AIdevdoer/wordlecup-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.wordlecup.today/mcp"
+    }
+  ]
+}

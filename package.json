@@ -1,0 +1,23 @@
+{
+  "name": "wordlecup-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote MCP server for football, NBA and NFL player data and Wordle-style player comparisons from wordlecup.today",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc",
+    "sync-data": "node scripts/sync-data.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261128.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.169.0"
+  }
+}
